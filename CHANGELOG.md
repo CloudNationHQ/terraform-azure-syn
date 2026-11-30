@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.0](https://github.com/CloudNationHQ/terraform-azure-syn/compare/v3.1.0...v3.2.0) (2026-11-30)
+
+
+### Features
+
+* add ip_version_type to private endpoints ([#69](https://github.com/CloudNationHQ/terraform-azure-syn/issues/69)) ([769f855](https://github.com/CloudNationHQ/terraform-azure-syn/commit/769f8550f69f106148daf1b02c2a5fb22d33e9f2))
+
 ## [3.1.0](https://github.com/CloudNationHQ/terraform-azure-syn/compare/v3.0.0...v3.1.0) (2026-11-03)
 
 
